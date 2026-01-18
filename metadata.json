@@ -1,0 +1,7 @@
+{
+  "name": "Noé Nadador - Aprender a Ler e Escrever",
+  "description": "Uma aplicação interativa para alunos do 1º ano explorarem o poema 'Noé Nadador' através de leitura, escrita e atividades lúdicas assistidas por IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
